@@ -7,7 +7,8 @@ AdvancedReplay is a Minecraft replay recording and playback plugin.
 This fork focuses on adapting the original plugin to Minecraft 26.2 and maintaining compatibility with Paper servers.
 
 Project Information
-Information: Details Project
+Information: 
+Details Project
 AdvancedReplay 26.2
 Fork version: 1.8.19-26.2
 Original author: Jumper251
